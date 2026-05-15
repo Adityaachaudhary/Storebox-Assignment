@@ -1,0 +1,120 @@
+.tree-node-wrapper {
+  user-select: none;
+}
+
+.tree-row {
+  display: flex;
+  align-items: center;
+  height: 28px;
+  cursor: default;
+  border-radius: 4px;
+  gap: 4px;
+  position: relative;
+  transition: background 0.1s;
+}
+
+.tree-row.hovered {
+  background: #2a2d2e;
+}
+
+.toggle-icon {
+  width: 16px;
+  font-size: 11px;
+  color: #858585;
+  flex-shrink: 0;
+  text-align: center;
+}
+
+.folder-toggle {
+  cursor: pointer;
+}
+
+.file-spacer {
+  visibility: hidden;
+}
+
+.node-icon {
+  font-size: 14px;
+  flex-shrink: 0;
+}
+
+.node-name {
+  font-size: 13px;
+  color: #cccccc;
+  flex: 1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.rename-input {
+  flex: 1;
+  background: #3c3c3c;
+  border: 1px solid #007acc;
+  color: #cccccc;
+  font-size: 13px;
+  padding: 1px 4px;
+  border-radius: 3px;
+  outline: none;
+}
+
+.row-actions {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+  margin-right: 8px;
+  flex-shrink: 0;
+}
+
+.action-btn {
+  background: transparent;
+  border: none;
+  color: #9d9d9d;
+  font-size: 11px;
+  padding: 2px 6px;
+  border-radius: 3px;
+  cursor: pointer;
+  transition: background 0.1s, color 0.1s;
+}
+
+.action-btn:hover {
+  background: #3c3c3c;
+  color: #ffffff;
+}
+
+.delete-btn:hover {
+  background: #5a1d1d;
+  color: #f48771;
+}
+
+.rename-btn:hover {
+  background: #1e3a5f;
+  color: #75beff;
+}
+
+.children {
+  /* no extra indent, TreeNode handles paddingLeft */
+}
+
+.add-item-row {
+  display: flex;
+  align-items: center;
+  height: 28px;
+  gap: 4px;
+}
+
+.add-input {
+  flex: 1;
+  background: #3c3c3c;
+  border: 1px solid #007acc;
+  color: #cccccc;
+  font-size: 13px;
+  padding: 1px 6px;
+  border-radius: 3px;
+  outline: none;
+  margin-right: 8px;
+}
+
+.add-input::placeholder {
+  color: #666;
+}
